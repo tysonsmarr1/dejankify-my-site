@@ -1,0 +1,20 @@
+body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.app-container {
+  display: flex;
+  height: 100vh; /* Full viewport height */
+  width: 100vw;  /* Full viewport width */
+  overflow: hidden; /* Prevent body scroll, content scrolls within MainContent */
+  font-family: 'Inter', sans-serif; /* Using a common modern font */
+}
+
+/* Ensure MainContent takes the remaining space and is scrollable */
+.app-container > main {
+  flex-grow: 1;
+  overflow-y: auto;
+}
